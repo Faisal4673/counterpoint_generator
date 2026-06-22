@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS / editor
+.DS_Store
+.vscode/
+
+# Local scratch (not part of the published project)
+commit_history/
+Final_Version/

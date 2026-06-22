@@ -1,10 +1,15 @@
-from note_series import Note_Series
+from counterpoint_series import Counterpoint_series
 
 def main():
-    length = int(input("Input Series Length: "))
-    species = int(input("Input Species (1 or 2): "))
-    note_series = Note_Series(length, species)
-    print("Series: ", note_series.series)
-    print("Reverse Series: ", note_series.reverse_series)
+    name = input("input name for counterpoint series: ")
+    counterpoint = Counterpoint_series(name)
+    print("series 1: ", counterpoint.series1.get_notes())
+    print("series 2: ", counterpoint.series2.get_notes())
+    mobius = input("do you want to create a mobius strip? (y/n): ")
+    if mobius.lower() == "y":
+        counterpoint.mobius_strip()
+        print("mobius strip created!")
+        print("series 1: ", counterpoint.series1.get_notes())
+        print("series 2: ", counterpoint.series2.get_notes())
 
 main()

@@ -22,12 +22,3 @@ class Counterpoint_series:
         self.series1 = reroll_mobius_strip(self.series1)
         self.series2.overwrite(self.series1.reverse_series)
     
-
-
-counterpoint_series = Counterpoint_series("counterpoint_series")
-counterpoint_series.mobius_strip()
-print("Series 1 notes:")
-print(counterpoint_series.get_series1_notes())
-print("Series 2 notes:")
-print(counterpoint_series.get_series2_notes())
-
